@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: mongodb-alexi
+  data:
+    mongodb:
+      srv: mongodb+srv
+      username: yogialexiusn_db_user
+      password: sjNg6sPBPmnuqAVR
+      host: cluster0.df8oywz.mongodb.net
+      database: alexinaimogo
+      authentication-database: admin
